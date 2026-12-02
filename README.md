@@ -25,6 +25,6 @@ Open http://localhost:8000 . All site assets use relative paths, so the GitHub P
 
 ## Remaining content before public launch
 
-The site retains its draft banner and noindex setting. Confirm the pack contact address and registration link, verify calendar/document access, and review current fees and dates before removing draft notices. Contact buttons currently explain that contact setup is in progress.
+The user confirmed calendar and uniform-guide access, membership fees, the joining process, and the calendar and leader directory. Jiyoung has been removed at the user’s request. Draft notices have been removed, but keep the noindex,nofollow setting until the user explicitly approves search-engine indexing. The pack is choosing a webmaster and shared contact email; contact buttons explain the current arrangement and point prospective families to Scouting America’s directory.
 
 Never add private activity-sheet or information-sheet links, family sign-up data, or personal contact emails. Kristi’s approved illustrated portrait is included; other family portraits and original photographs are not.
