@@ -20,7 +20,8 @@ jobs:
       - name: Check site files and image references
         run: python3 scripts/check_site.py
   deploy:
-    if: github.event_name != 'pull_request'
+    # Manual runs can target other branches; only main may publish the site.
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
     needs: validate
     runs-on: ubuntu-latest
     permissions:
