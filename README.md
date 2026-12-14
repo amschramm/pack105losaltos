@@ -11,7 +11,7 @@ No domain purchase is needed. The expected default address is https://amschramm.
 3. Open Actions → Validate and deploy GitHub Pages. Run the workflow manually if the initial push ran before Pages was enabled.
 4. Use the successful deployment’s URL to verify the site.
 
-Pushes to `main` validate JavaScript and assets before deploying only `dist/`. Pull requests validate without deploying. No Cloudflare credentials, custom domain, or additional deployment secrets are needed. The repository’s plan and visibility must support Pages. A custom domain can be added in Pages settings later.
+Pushes to `main` validate JavaScript and assets before deploying only `dist/`. Pull requests validate without deploying, even though the workflow name includes “deploy.” Manual runs deploy only when `main` is selected; runs on other branches only validate. No Cloudflare credentials, custom domain, or additional deployment secrets are needed. The repository’s plan and visibility must support Pages. A custom domain can be added in Pages settings later.
 
 ## Local preview and checks
 
